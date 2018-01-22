@@ -15,6 +15,6 @@ Matplotlib 2.1.0
 # **Install**
 
 Download Miniconda or Anaconda Distribution at https://www.anaconda.com/download/#macos for Python 3.6 (suggested) or 2.7.
-Install Obspy following the instructions were given here https://github.com/obspy/obspy/wiki/Installation-via-Anaconda
+Install Obspy following the instructions provided at https://github.com/obspy/obspy/wiki/Installation-via-Anaconda
 Finally, install bottleneck (conda install bottleneck).
 
